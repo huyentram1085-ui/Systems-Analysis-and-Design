@@ -1,9 +1,5 @@
 # 🍱 SORA SUSHI - HỆ THỐNG ĐẶT BÀN NHÀ HÀNG (Restaurant Table Booking System)
 
-![Project Status](https://img.shields.io/badge/Status-Completed-success)
-![Course](https://img.shields.io/badge/Subject-Ph%C3%A2n%20t%C3%ADch%20%26%20Thi%E1%BA%BFt%20k%E1%BA%BF%20H%E1%BB%87%20th%E1%BB%91ng-blue)
-![University](https://img.shields.io/badge/University-UTH-red)
-
 ## 📌 Giới thiệu dự án
 **SORA SUSHI** là dự án Tiểu luận môn **Phân tích và Thiết kế Hệ thống** (Trường Đại học Giao thông vận tải TP.HCM - UTH). 
 
