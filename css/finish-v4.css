@@ -1,0 +1,64 @@
+/* SORA SUSHI V4 — business rule UX and internal readability refinements.
+   Overrides V1–V3 without changing the established Japanese dining aesthetic. */
+:root{--v4-text:#342a26;--v4-muted:#6d5b51;--v4-accent:#a85046;}
+.internal-welcome h2{color:#fff8ef!important;text-shadow:0 1px 2px #27181166;font-weight:500}
+.internal-welcome .sora-overline{color:#f3cdb5!important}
+.internal-welcome p{color:#f3e5d8!important;font-size:16px!important;line-height:1.8}
+.sidebar.sora-internal-sidebar nav button{font-size:14px;line-height:1.45;font-weight:600}
+.sidebar.sora-internal-sidebar .internal-role-label{font-size:12px}
+.internal-card-grid .internal-link-card strong{font-size:23px}
+.internal-card-grid .internal-link-card span:not(.internal-card-icon){font-size:15px;color:#58483f}
+.internal-card-grid .internal-link-card i{font-size:14px}
+.internal-stats .stat{font-size:13px;color:#5c4d43;line-height:1.6}
+.internal-stats .stat strong{font-size:32px}
+.internal-demo-disclaimer{font-size:13px;color:#655448}
+.admin-main .table-wrap{overflow-x:auto}
+.admin-main .table-wrap table td,.admin-main .table-wrap table th{font-size:13px;line-height:1.5}
+.customer-screen:not(:has(.sora-booking-intro)) {width:min(100%,610px)}
+.customer-screen .figma-info p,.customer-screen .screen-subtitle{font-size:15px;line-height:1.75}
+.customer-screen .figma-info h3{font-size:18px}
+.customer-screen .field label{font-size:15px}
+.customer-screen .field input,.customer-screen .field select,.customer-screen .field textarea{font-size:16px}
+.customer-screen .back-link,.customer-screen .btn{font-size:14px}
+.sora-booking-note{font-size:13px!important;line-height:1.8!important;color:#6b5a51!important}
+.sora-qr-intro{margin:0 0 14px;font-size:15px;line-height:1.7;color:#55453e}
+.sora-qr-intro strong{display:block;letter-spacing:.035em;color:#352720}
+.sora-qr-intro p{margin:5px 0 0}
+.sora-qr-intro+.scan-box .scan-frame video{width:100%;max-height:260px;object-fit:cover;border-radius:8px}
+.sora-inline-actions{display:flex;gap:11px;flex-wrap:wrap;margin:14px 0}
+.sora-inline-actions>.btn{flex:1 1 185px;min-height:46px}
+.sora-table-legend{display:flex;flex-wrap:wrap;gap:12px 15px;align-items:center;margin:14px 0 17px;font-size:13px;color:#584e45}
+.sora-table-legend span{display:flex;gap:7px;align-items:center}
+.sora-table-legend i{width:13px;height:13px;display:inline-block;border-radius:4px;border:1px solid #4b443d55}
+.sora-table-legend .legend-available{background:#399765}
+.sora-table-legend .legend-selected{background:#264a3c}
+.sora-table-legend .legend-reserved{background:#eac879}
+.sora-table-legend .legend-disabled{background:#d9d0c9}
+.sora-find-count{font-size:14px;margin:8px 0 15px;color:#554a43}
+.sora-empty-state{border:1px solid #e1cbbc;border-left:4px solid #ad5e52;border-radius:8px;padding:18px;margin:15px 0;background:#fff7ee}
+.sora-empty-state strong{font-size:17px;color:#52392d}
+.sora-empty-state p{font-size:14px;line-height:1.7;color:#6b594c}
+.sora-empty-state .btn{display:inline-block;width:auto;max-width:100%;margin-top:8px}
+.qr-actual{background:#fff;padding:16px;border:1px solid #decfbe;box-shadow:0 6px 22px #2f24150b;border-radius:12px;width:fit-content;margin:22px auto}
+.qr-actual svg{display:block;width:218px;height:218px;image-rendering:pixelated}
+.lookup-result .qr-actual svg{width:160px;height:160px}
+.sora-token-hint{color:#6c574a;overflow-wrap:anywhere;font-size:13px;line-height:1.7;text-align:center;margin:12px 0}
+.sora-token-hint code{display:inline-block;max-width:100%;overflow-wrap:anywhere;background:#f3e8de;border:1px solid #decbb9;padding:5px 8px;border-radius:4px;color:#764236;font-size:12px}
+.booking-modal{width:min(100%,535px);background:#fffaf4;border:1px solid #d9c6b5;box-shadow:0 20px 72px #24130e44}
+.booking-modal h2{font-family:'Playfair Display',Georgia,serif;color:#422e27;font-size:27px}
+.booking-modal p{font-size:14px;line-height:1.8;color:#665349}
+.booking-modal .field label{font-size:14px}
+.booking-modal .field input,.booking-modal .field select{font-size:15px;min-height:46px}
+.booking-modal .btn{font-size:14px;min-height:47px}
+.table-figma small{font-size:12px}
+.status-pill{font-size:12px;padding:7px 11px}
+@media(max-width:700px){
+ .internal-welcome h2{font-size:27px}
+ .internal-welcome p{font-size:15px!important}
+ .sidebar.sora-internal-sidebar nav button{font-size:12.5px}
+ .qr-actual svg{width:185px;height:185px}
+ .customer-screen:not(:has(.sora-booking-intro)){width:100%}
+ .modal-actions{flex-wrap:wrap}
+ .modal-actions>.btn{flex:1 1 150px}
+ .admin-main .table-wrap table{min-width:780px}
+}

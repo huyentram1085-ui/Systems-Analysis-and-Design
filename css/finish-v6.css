@@ -1,0 +1,5 @@
+/* V6: giao diện quản lý gọn, liên kết chuyển sang vận hành nhân viên. */
+.catalog-to-operations{display:inline-block;margin-left:12px;padding:7px 10px;border:1px solid #bba391;border-radius:5px;background:#fffaf4;color:#70463b;font-size:13px;font-weight:700;cursor:pointer}
+.catalog-to-operations:hover{background:#eee1d3}
+.sora-internal-sidebar .internal-switch{color:#f6dfc8;border:1px solid rgba(255,255,255,.24);margin-top:9px}
+@media(max-width:650px){.catalog-to-operations{display:block;margin:10px 0 0;width:100%;text-align:center}.sora-internal-sidebar .internal-role-label{font-size:11px}}

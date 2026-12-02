@@ -1,0 +1,5 @@
+/* V9: QR mã hóa chính xác mã đặt bàn; giao diện chỉ có 1 mã cho khách. */
+.sora-qr-code-block { display: flex; flex-direction: column; align-items: center; gap: 7px; max-width: 100%; }
+.sora-qr-code-block .qr-actual { margin-bottom: 0; }
+.sora-qr-code-caption { margin: 0 0 10px; font: 500 13px/1.65 "Be Vietnam Pro", sans-serif; color: #725548; text-align: center; overflow-wrap: anywhere; }
+.sora-qr-code-caption strong { color: #29211d; font-weight: 700; letter-spacing: .4px; }

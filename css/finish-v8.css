@@ -1,0 +1,4 @@
+/* V8: QR ngắn và thao tác nâng cấp minh bạch cho phiếu demo cũ. */
+.sora-qr-renew{display:block;margin:4px auto 20px;background:#f7eee6;color:#864536;border:1px solid #d9b6a6;border-radius:6px;padding:11px 16px;min-height:42px;font:600 12px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.sora-qr-renew:hover{background:#eeded2}
+.sora-qr-test-details code{font-size:13px;letter-spacing:.04em;font-weight:600;overflow-wrap:anywhere}
