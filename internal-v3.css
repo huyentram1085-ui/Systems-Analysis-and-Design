@@ -1,0 +1,129 @@
+/* SORA SUSHI – Nội bộ V3. Các quy tắc riêng, không thay đổi phong cách trang chủ. */
+:root {
+  --internal-ink: #2d2520;
+  --internal-brown: #251d19;
+  --internal-brown-2: #392821;
+  --internal-red: #a84f47;
+  --internal-border: #e7dbca;
+  --internal-cream: #f7f2ea;
+}
+.sora-login-mark { display:flex; justify-content:center; align-items:center; gap:12px; color:#2d2520; margin:0 auto 18px; }
+.sora-login-mark span { display:grid; place-items:center; border:1px solid #ac8e73; width:40px; height:40px; border-radius:50%; font-family:Georgia,serif; font-size:20px; }
+.sora-login-mark strong {font-family:'Playfair Display',Georgia,serif;font-size:24px;letter-spacing:.045em}
+.login-page { background:linear-gradient(135deg,#f4ece2 0%,#faf6f0 53%,#efe1d5 100%); }
+.login-card {border:1px solid #dfcebb; box-shadow:0 27px 70px rgba(63,36,25,.12);width:min(100%,490px);padding:42px clamp(24px,5vw,47px) 34px;}
+.login-card .login-caption {display:block;font-size:12px;color:#a14e46;letter-spacing:.095em;margin:0 0 14px;}
+.login-card h1 {font-family:'Playfair Display',Georgia,serif;color:#2a211d;font-size:34px;margin-bottom:8px}
+.login-description {font-size:15px;color:#5c4b41;margin:0 0 25px;text-align:center}
+.login-card .field {margin-bottom:17px}
+.login-card .field label {color:#382923;font-weight:600}
+.login-card input {border:1px solid #d9cbbd;border-radius:6px;background:#fff;min-height:51px}
+.login-card input:focus {border-color:#aa6156}
+.login-card .btn.login-submit {background:var(--internal-brown);color:white;font-size:15px;min-height:52px;border-radius:5px}
+.login-card .btn.login-submit:hover {background:#443129}
+.login-card .back-link {color:#8d4a41;font-size:14px}
+/* Navigation */
+.admin-layout {background:#f8f4ee;grid-template-columns:256px minmax(0,1fr);}
+.sidebar.sora-internal-sidebar {background:var(--internal-brown);padding:30px 17px 22px;gap:16px;color:#f7efe7;}
+.internal-brand {display:flex;align-items:center;gap:11px;border-bottom:1px solid rgba(255,255,255,.14);padding:0 10px 22px;}
+.internal-brand-symbol {display:grid;place-items:center;width:40px;height:40px;flex:none;border:1px solid #bfa18c;border-radius:50%;font-family:Georgia,serif;font-size:19px;}
+.internal-brand b {display:block;font-family:'Playfair Display',Georgia,serif;font-size:19px;letter-spacing:.045em;line-height:1.2;}
+.internal-brand small {display:block;color:#ceb8a6;font-size:10px;font-weight:600;letter-spacing:.065em;line-height:1.5;}
+.internal-role-label {font-size:11px;font-weight:700;color:#e6b4a6;letter-spacing:.09em;padding:3px 12px;text-transform:uppercase;overflow-wrap:anywhere;}
+.sidebar.sora-internal-sidebar nav {display:grid;gap:6px}
+.sidebar.sora-internal-sidebar button {color:#f4ede7;border-radius:6px;padding:13px 12px;font-size:13px;letter-spacing:.018em;min-height:46px;line-height:1.5;text-align:left}
+.sidebar.sora-internal-sidebar nav button:hover,.sidebar.sora-internal-sidebar nav button.active {background:#654037;color:#fff}
+.sidebar.sora-internal-sidebar nav button.active {box-shadow:inset 3px 0 #e2a98e}
+.sidebar.sora-internal-sidebar .internal-home {margin-top:auto;color:#dbb9aa;border:1px solid #7b6157}
+.sidebar.sora-internal-sidebar .logout {margin-top:0;border:1px solid #7b6157}
+.sidebar.sora-internal-sidebar .logout:hover {background:#7b3732}
+.admin-main {padding:clamp(24px,4vw,50px) clamp(20px,4vw,58px);color:var(--internal-ink);}
+.internal-heading {display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:27px}
+.internal-heading .admin-title {font-family:'Playfair Display',Georgia,serif;color:#2d2520;font-size:clamp(28px,3vw,38px);margin:5px 0 0;line-height:1.25}
+.internal-overline {margin:0;font-size:11px;font-weight:700;color:#9f554c;letter-spacing:.13em}
+.internal-role-badge {border:1px solid #ddc8ba;color:#934e43;background:#fff7f0;font-size:12px;font-weight:700;letter-spacing:.06em;padding:8px 12px;border-radius:50px;white-space:nowrap}
+.internal-demo-disclaimer {margin:30px 0 0;border-top:1px solid #e4d7c9;padding-top:15px;font-size:13px;color:#766358}
+.internal-welcome {background:linear-gradient(115deg,#36251f,#6a3f34);color:#f6e9dd;display:flex;justify-content:space-between;gap:18px;padding:30px clamp(22px,4vw,45px);min-height:184px;align-items:center;border-radius:12px;position:relative;overflow:hidden;margin-bottom:22px}
+.internal-welcome .sora-overline {color:#ebbc9e;font-size:11px}
+.internal-welcome h2 {font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(25px,3vw,37px);margin:8px 0}
+.internal-welcome p {color:#e3c9b9;max-width:690px;margin:0;font-size:15px;line-height:1.7}
+.internal-welcome-glyph {font-size:125px;opacity:.10;position:absolute;right:30px;top:0;pointer-events:none}
+.internal-stats {grid-template-columns:repeat(4,minmax(0,1fr))}
+.internal-stats .stat {min-height:130px;border:1px solid var(--internal-border);border-radius:9px;color:#806b5e;font-size:12px;background:#fffefa}
+.internal-stats .stat strong {color:#99483e;font-size:29px}
+.internal-card-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.internal-link-card {background:#fffefa;display:flex;text-align:left;flex-direction:column;align-items:flex-start;gap:10px;border:1px solid #e4d8ca;padding:25px;border-radius:10px;color:#342721;min-height:218px;transition:transform .18s,border-color .18s,box-shadow .18s}
+.internal-link-card:hover {transform:translateY(-3px);border-color:#b57866;box-shadow:0 14px 25px #39291b14}
+.internal-card-icon {font-size:27px;color:#a25349;line-height:1.1}
+.internal-link-card strong {font-family:'Playfair Display',Georgia,serif;font-size:21px;font-weight:600;line-height:1.3}
+.internal-link-card span:not(.internal-card-icon) {font-size:14px;color:#786659;line-height:1.7}
+.internal-link-card i {font-size:13px;color:#9b5146;font-style:normal;font-weight:700;margin-top:auto}
+/* The staff pages retain their original structures, but share SORA colors. */
+.admin-main .stat {border-color:#e4d9cd}
+.admin-main .stat strong {color:#9b5148}
+.admin-main .filters select {border-color:#e1d2c4;background-color:#fff}
+.admin-main .table-wrap,.admin-main .layout-panel,.admin-main .checkin-left,.admin-main .checkin-info {border-color:#e8dbcd}
+.admin-main .table-wrap table th {background:#f4ece3;color:#5d453a}
+.admin-main .booking-row.selected-booking {background:#f9eae4;outline-color:#b77866}
+.admin-main .btn {background:#70463b;color:#fff}
+.admin-main .btn:hover {background:#8b5546}
+.admin-main .btn-outline {background:transparent;color:#734b3e;border:1px solid #ab7c6e}
+.admin-main .btn-outline:hover {background:#f7eae2}
+.admin-main .layout-table.chosen {background:#70463b;border-color:#70463b}
+.admin-main .scan-frame {border-color:#a47866}
+/* Catalog management */
+.internal-lead {color:#6a574d;font-size:15px;margin:0 0 24px;max-width:920px;line-height:1.8}
+.catalog-grid {display:grid;grid-template-columns:minmax(260px,.85fr) minmax(350px,1.15fr);gap:18px;align-items:start}
+.catalog-panel {background:#fffefa;border:1px solid #e4d7ca;border-radius:11px;padding:22px;min-width:0}
+.catalog-panel-heading {display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:13px;border-bottom:1px solid #eadfd5;margin-bottom:14px}
+.catalog-panel-heading h2 {margin:0;font-family:'Playfair Display',Georgia,serif;font-size:22px;color:#322621}
+.catalog-panel-heading span {font-size:12px;color:#8b6d5c}
+.catalog-list {display:grid;gap:8px}
+.catalog-entry {display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #f1eae3}
+.catalog-entry > div {min-width:0;display:flex;flex-direction:column;gap:4px}
+.catalog-entry strong {font-size:14px;color:#3a2922;overflow-wrap:anywhere}
+.catalog-entry > div span {font-size:12px;color:#806b5e;line-height:1.5}
+.catalog-status {display:inline-block;border:1px solid #f0d3c2;padding:5px 8px;border-radius:50px;background:#f5e9e2;color:#90594b;font-size:11px;font-weight:700;white-space:nowrap}
+.catalog-status.on {color:#26654b;background:#e7f3eb;border-color:#cae2d1}
+.catalog-edit-btn {background:#f2e6da;color:#6e4136;padding:7px 12px;border-radius:5px;font-size:12px;font-weight:700}
+.catalog-edit-btn:hover {background:#e6d0c1}
+.catalog-table-wrap {overflow:auto;max-height:410px;border:1px solid #efe4d7;border-radius:7px}
+.catalog-table {min-width:455px;width:100%;font-size:12px}
+.catalog-table th {font-size:11px;background:#f6eee4;position:sticky;top:0;z-index:1}
+.catalog-table td,.catalog-table th {padding:10px 7px}
+.catalog-form {display:grid;grid-template-columns:1fr;gap:8px;border-top:1px solid #e8dbcf;margin-top:23px;padding-top:22px}
+.catalog-form h3 {font-family:'Playfair Display',Georgia,serif;font-size:20px;margin:0 0 5px}
+.catalog-form label {margin-top:8px;font-size:13px;font-weight:700;color:#503a30}
+.catalog-form input,.catalog-form select {width:100%;border:1px solid #d9c8b8;background:#fff;min-height:43px;border-radius:6px;padding:9px 12px;font-size:14px}
+.catalog-actions {display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.catalog-actions .btn {font-size:13px;min-height:43px}
+.catalog-feedback {margin:0;color:#426b50;font-size:12px}
+.catalog-note {border-left:3px solid #a45b4d;color:#6a5c52;padding:12px 17px;background:#f7eee6;border-radius:4px;font-size:13px;line-height:1.8;margin-top:22px}
+.table-figma.unavailable,.table-figma:disabled.unavailable {background:#d9d0c9;color:#6b5549;opacity:.85}
+@media(max-width:1100px){
+  .catalog-grid {grid-template-columns:1fr}
+  .admin-layout {grid-template-columns:218px minmax(0,1fr)}
+  .internal-stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+  .admin-layout {grid-template-columns:1fr}
+  .sidebar.sora-internal-sidebar {padding:18px 15px;gap:10px}
+  .internal-brand {padding:0 5px 13px}
+  .sidebar.sora-internal-sidebar nav {grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .sidebar.sora-internal-sidebar button {font-size:12px;padding:11px 8px;min-height:44px}
+  .sidebar.sora-internal-sidebar .internal-home,.sidebar.sora-internal-sidebar .logout {margin-top:0}
+  .admin-main {padding:23px 15px}
+  .internal-role-badge {font-size:10px}
+  .internal-card-grid {grid-template-columns:1fr}
+  .internal-link-card {min-height:160px;padding:22px}
+  .catalog-panel {padding:16px}
+  .internal-welcome {padding:24px 20px}
+  .internal-welcome-glyph {display:none}
+  .catalog-entry {grid-template-columns:minmax(0,1fr) auto}
+  .catalog-entry .catalog-edit-btn {grid-column:2}
+}
+@media(max-width:410px){
+  .internal-heading {align-items:flex-start;flex-direction:column}
+  .sidebar.sora-internal-sidebar nav {grid-template-columns:1fr 1fr}
+  .catalog-actions .btn {flex:1 1 100%}
+}

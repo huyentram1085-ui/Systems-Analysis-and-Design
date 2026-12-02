@@ -1,0 +1,14 @@
+/* SORA SUSHI V5 | targeted usability refinements, no redesign of V4 */
+.customer-screen .error[role="alert"],.customer-screen .error {line-height:1.65}
+.customer-screen .sora-empty-state p {font-size:15px;line-height:1.75}
+.admin-main .filters {display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.admin-main .filters select {min-width:150px;max-width:100%;font-size:14px}
+.admin-main .filters .btn {min-height:43px}
+.admin-main .table-wrap table td,.admin-main .table-wrap table th {white-space:nowrap}
+.admin-main .table-wrap table td:nth-child(3) {white-space:normal;min-width:135px}
+.sora-booking-note {overflow-wrap:anywhere}
+.sora-booking-fields .field input[type="number"] {appearance:auto}
+@media(max-width:700px){
+  .admin-main .filters select {flex:1 1 190px;min-width:0;width:100%}
+  .admin-main .filters .btn{flex:1 1 100%}
+}

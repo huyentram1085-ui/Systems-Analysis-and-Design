@@ -1,0 +1,169 @@
+/*
+  SORA SUSHI — Typography & Readability Upgrade v2
+  This stylesheet is intentionally loaded AFTER style.css.
+  Focus: body copy, controls, captions, navigation and responsive reading sizes.
+  Large editorial titles and the v1 layout/images stay unchanged.
+*/
+
+:root {
+  --sora-font-body: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  --sora-text-primary: #342a25;
+  --sora-text-secondary: #66564b;
+  --sora-text-on-dark: #e9dacf;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--sora-font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--sora-text-primary);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button, input, select, textarea { font-family: inherit; }
+button { line-height: 1.45; }
+p { line-height: 1.8; }
+
+/* SORA brand + editorial homepage */
+.sora-brand-copy small { font-size: 10px; letter-spacing: .14em; opacity: .88; }
+.sora-navigation { gap: clamp(14px, 1.4vw, 23px); }
+.sora-navigation a, .sora-navigation button {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .015em;
+  line-height: 1.45;
+}
+.sora-nav-reserve { font-size: 14px; font-weight: 700; letter-spacing: .025em; min-height: 46px; }
+.sora-btn { font-size: 14px; font-weight: 700; letter-spacing: .04em; line-height: 1.5; min-height: 56px; }
+.sora-overline, .sora-eyebrow { font-size: 12.5px; line-height: 1.65; letter-spacing: .105em; }
+.sora-section-index { font-size: 12px; letter-spacing: .09em; }
+.sora-hero-inner > p { font-size: 17px; line-height: 1.85; max-width: 555px; }
+.sora-hero-link { font-size: 14px; letter-spacing: .025em; }
+.sora-hero-side { font-size: 11px; }
+.sora-hero-bottom { font-size: 11.5px; letter-spacing: .09em; }
+.sora-intro-content > p, .sora-space-content > p { font-size: 16px; line-height: 1.85; color: #58483f; }
+.sora-facts span { font-size: 13.5px; line-height: 1.6; color: #5c4e43; }
+.sora-text-link { font-size: 14px; letter-spacing: .025em; }
+.sora-photo-label, .sora-space-caption { font-size: 11.5px; letter-spacing: .06em; }
+.sora-section-head > p { font-size: 15.5px; line-height: 1.8; color: #5e4f44; max-width: 340px; }
+.sora-dish-details > span { font-size: 12px; letter-spacing: .07em; }
+.sora-dish-details p { font-size: 15px; line-height: 1.75; color: #625348; }
+.sora-space-tags span { font-size: 13.5px; line-height: 1.4; color: #493c32; padding: 11px 15px; }
+.sora-steps p { font-size: 15.5px; line-height: 1.8; color: #5c4e44; }
+.sora-last-cta > p { font-size: 16px; line-height: 1.8; color: var(--sora-text-on-dark); }
+.sora-link-ghost { font-size: 14px; letter-spacing: .03em; }
+.sora-disclaimer { font-size: 13px; line-height: 1.7; color: #5c4b40; }
+.sora-footer-inner p { font-size: 14.5px; line-height: 1.85; color: #d0c2b6; }
+.sora-footer-inner h3 {
+  font-family: var(--sora-font-body);
+  font-size: 13px;
+  letter-spacing: .07em;
+  font-weight: 700;
+  color: #f0e6d9;
+}
+.sora-footer-inner a, .sora-footer-inner button {
+  font-size: 14.5px;
+  color: #ded0c3;
+  line-height: 1.65;
+  padding: 7px 0;
+}
+.sora-footer-inner a:hover, .sora-footer-inner button:hover { color: #fff; text-decoration: underline; }
+.sora-footer-bottom { font-size: 12.5px; line-height: 1.8; letter-spacing: .01em; color: #bbab9b; }
+
+/* Booking journey + all legacy functional screens */
+label { font-size: 14.5px; line-height: 1.5; color: #493c32; }
+input, select, textarea { font-size: 16px; line-height: 1.5; min-height: 48px; color: #342a25; }
+input::placeholder, textarea::placeholder { color: #82746b; opacity: 1; }
+.btn { font-size: 15px; line-height: 1.45; min-height: 46px; letter-spacing: .015em; }
+.btn-small { font-size: 13.5px; min-height: 40px; }
+.back-link { font-size: 14px; letter-spacing: .015em; }
+.error { font-size: 13.5px; }
+.success { font-size: 14px; }
+.page-kicker, .home-eyebrow, .login-caption { font-size: 12.5px; letter-spacing: .09em; }
+.home-description, .login-description { font-size: 15.5px; line-height: 1.8; }
+.screen-subtitle { font-size: 15px; line-height: 1.75; color: #64554b; }
+.figma-info p { font-size: 15px; line-height: 1.7; color: #5a4c42; }
+.figma-form-section h3, .figma-info h3 { font-size: 18px; }
+.legend { font-size: 13px; line-height: 1.6; color: #5b4d42; }
+.table-figma strong { font-size: 16px; }
+.table-figma small { font-size: 12px; }
+.qr-placeholder span { font-size: 13.5px; }
+.status-pill { font-size: 12px; line-height: 1.4; }
+.cancel-note { font-size: 14.5px; color: #5b4d44; }
+.sora-booking-intro p { font-size: 16px; line-height: 1.8; color: #e8d9cb; }
+.sora-booking-note { font-size: 13.5px; line-height: 1.75; color: #66564b; }
+
+/* Staff / admin information density, still scannable */
+.sidebar button { font-size: 14px; letter-spacing: .015em; line-height: 1.5; }
+.stat { font-size: 13px; line-height: 1.5; letter-spacing: .01em; color: #63564c; }
+.admin-main table { font-size: 13.5px; line-height: 1.5; }
+.admin-main table th { font-size: 12.5px; letter-spacing: .015em; }
+.admin-main table td { color: #463c35; }
+.table-action { font-size: 12.5px; padding: 8px 11px; }
+.scan-frame { font-size: 13px; letter-spacing: .02em; line-height: 1.6; }
+.checkin-info > div p { font-size: 14px; line-height: 1.7; color: #584a41; }
+.layout-warning, .empty-layout { font-size: 14px; }
+.booking-modal p { font-size: 15px; line-height: 1.75; color: #5a4c42; }
+.modal-actions .btn { font-size: 14px; }
+
+/* Keyboard navigation (desktop and mobile). */
+:where(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid #a84f45;
+  outline-offset: 3px;
+}
+
+/* A readable 14px navigation needs the mobile menu sooner than v1's 920px. */
+@media (max-width: 1240px) {
+  .sora-navigation {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: #2b211c;
+    box-shadow: 0 25px 35px #20150f45;
+    padding: 18px 24px 25px;
+    flex-direction: column;
+    gap: 2px;
+    align-items: stretch;
+    z-index: 50;
+  }
+  .sora-navigation.is-open { display: flex; }
+  .sora-navigation a, .sora-navigation button,
+  .sora-header.on-dark .sora-navigation a,
+  .sora-header.on-dark .sora-navigation button {
+    font-size: 15px; color: #f7eee0; padding: 13px 8px; text-align: left;
+  }
+  .sora-menu-toggle { display: flex; }
+}
+
+@media (max-width: 660px) {
+  body { font-size: 15px; }
+  .sora-nav-wrap { gap: 8px; }
+  .sora-brand-copy small { font-size: 8.5px; letter-spacing: .08em; }
+  .sora-nav-reserve { font-size: 12.5px; min-height: 40px; padding: 9px 12px; }
+  .sora-hero-inner > p { font-size: 15.5px; line-height: 1.8; }
+  .sora-hero-link { font-size: 14px; }
+  .sora-hero-bottom { font-size: 10.5px; }
+  .sora-hero-side { display: none; }
+  .sora-overline, .sora-eyebrow { font-size: 11.5px; letter-spacing: .07em; }
+  .sora-section-index { font-size: 11.5px; }
+  .sora-intro-content > p, .sora-space-content > p { font-size: 15.5px; }
+  .sora-section-head > p { font-size: 15px; max-width: 100%; }
+  .sora-facts span { font-size: 12px; }
+  .sora-dish-details p, .sora-steps p { font-size: 15px; }
+  .sora-footer-inner p, .sora-footer-inner a, .sora-footer-inner button { font-size: 14px; }
+  .sora-footer-bottom { font-size: 12px; }
+  .sora-booking-intro p { font-size: 15px; }
+  .sora-booking-fields .figma-form input, .sora-booking-fields .figma-form select { font-size: 16px; }
+  .sora-btn { font-size: 13.5px; }
+  .admin-main table { font-size: 13px; }
+  .sidebar button { font-size: 13px; }
+}
+
+@media (max-width: 365px) {
+  .sora-brand-copy strong { font-size: 21px; }
+  .sora-brand-copy small { font-size: 7.5px; }
+  .sora-nav-reserve span { display: none; }
+  .sora-facts { flex-wrap: wrap; gap: 16px; }
+  .sora-facts > div { flex: 1 0 29%; }
+}

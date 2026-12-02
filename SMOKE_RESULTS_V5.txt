@@ -1,0 +1,20 @@
+SORA SUSHI V5 – KIỂM TRA LOGIC (KHÔNG PHẢI KIỂM THỬ TRÌNH DUYỆT)
+
+Lệnh thử:
+  cd website_dat_ban
+  node qa/smoke_v5.cjs
+
+Kết quả ghi nhận: 16/16 bài thử logic đạt (TZ=Asia/Ho_Chi_Minh).
+Phạm vi: parse ngày giờ, BR01, BR02 (120 phút), BR03 (NO_SHOW), BR04,
+BR05 (token chỉ check-in 1 lần trên localStorage), FR02 tạo phiếu demo,
+FR03 xác minh mã+SĐT trên demo, trạng thái đăng nhập mô phỏng, bảng Nhân viên,
+trang thành công, kiểm tra liên kết CSS V5.
+
+KHÔNG BAO GỒM:
+- Chụp/kiểm tra giao diện thực tế trên Edge/Chrome hoặc điện thoại.
+- Kiểm thử mạng, API, Backend C++, MySQL, CORS, transaction đồng thời.
+- Kiểm thử bảo mật thực; mock sessionStorage/localStorage không đủ an toàn.
+
+Trình duyệt tự động trong môi trường xây dựng bị chặn truy cập localhost
+(net::ERR_BLOCKED_BY_ADMINISTRATOR); cần người dùng nghiệm thu UI trên Live Server.
+Đây KHÔNG phải kết quả TC01–TC13 cho báo cáo chính thức.

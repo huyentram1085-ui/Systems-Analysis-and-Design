@@ -1,0 +1,4 @@
+/backend/build/
+/backend/build-ninja/
+/.env
+**/.env

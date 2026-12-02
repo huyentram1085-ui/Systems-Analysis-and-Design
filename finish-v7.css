@@ -1,0 +1,6 @@
+/* V7: Mã đặt bàn hiển thị rõ, không phơi token QR ngẫu nhiên dài trên trang khách. */
+.sora-booking-code {font-size:clamp(17px,2.1vw,22px);letter-spacing:.035em;color:#833b30;font-weight:700;white-space:nowrap}
+.sora-qr-test-details {max-width:490px;margin:10px auto 22px;padding:11px 15px;background:#faf5ef;border:1px solid #e7dbcd;border-radius:7px;color:#614b40;font-size:12px}
+.sora-qr-test-details summary {font-weight:600;cursor:pointer;text-align:center}
+.sora-qr-test-details p {margin:12px 0 5px;line-height:1.6}
+.sora-qr-test-details code {display:block;overflow-wrap:anywhere;word-break:break-word;margin-top:6px;background:#f3e8de;padding:8px;border-radius:5px;font-size:12px}
